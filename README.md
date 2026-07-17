@@ -11,12 +11,16 @@ O projeto passou por um ciclo de melhorias contínuas para transformar um protó
 
 1. **Fase 1: A Concepção (Simulação Estática)**
    - **Como começou:** O sistema nasceu com uma interface gráfica simples (`Form` e `DataGridView`) contendo uma matriz fixa de dados congelada no próprio código (Hardcoded). O loop de interface precisou ser ajustado com `Application.Run` para garantir a persistência da tela. O comportamento simulava a varredura alterando cores textualmente.
+  ![Demonstração do Monitor de Ativos](assets/network-active-monitor.jpeg)
+   
 2. **Fase 2: Desacoplamento e Redes Reais (I/O e ICMP)**
    - **O Upgrade:** Substituição dos dados fixos por um mecanismo de leitura de arquivo externo (`servidores.txt`) em um caminho absoluto unificado (`C:\Temp`), facilitando a integração com relatórios gerados por CMDBs.
    - **Conectividade Ativa:** A simulação foi descartada e substituída por disparos reais de pacotes ICMP através da classe `System.Net.NetworkInformation.Ping`. Foi implementado o tratamento de erros robusto com `try-catch` para capturar falhas de rede/DNS sem derrubar a aplicação.
 3. **Fase 3: Monitoramento Contínuo (Automação em Tempo Real)**
    - **O Upgrade:** A varredura, que antes dependia do clique manual a cada verificação, foi automatizada através de um temporizador (`System.Windows.Forms.Timer`) configurado para rodar em ciclos contínuos de 5 segundos.
    - **Controles de Estado:** Adicionados botões de controle de fluxo (*Iniciar* e *Parar Monitoramento*) acoplados a um indicador visual de estado. A lógica interna da tabela foi otimizada com a retenção do índice de seleção ativo do analista (`_tabela.CurrentRow`) para impedir perda de foco visual durante a atualização automática da tela.
+  
+   ![Demonstração do Monitor de Ativos](assets/network-active-monitor_VFinal.png)
 
 ## 🚀 Funcionalidades Atuais
 - **Monitoramento Dinâmico:** Ciclo de varredura automatizado via Timer a cada 5s.
