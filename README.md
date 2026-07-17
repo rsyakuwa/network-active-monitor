@@ -5,7 +5,7 @@ Um dashboard em tempo real desenvolvido em C# (.NET) utilizando Windows Forms pa
 ## 🛡️ Contexto de Governança e Cibersegurança
 "Você não pode proteger o que não sabe que existe." Em cenários de auditoria e operações de segurança (SOC), manter a visibilidade do estado de conectividade dos ativos é crucial para mitigar riscos de *Shadow IT* e incidentes de indisponibilidade. Este dashboard automatiza a verificação contínua consumindo uma listagem padronizada de hosts.
 
-## 🪵 Histórico de Evolução (Upgrades)
+## 📈 Histórico de Evolução (Upgrades)
 
 O projeto passou por um ciclo de melhorias contínuas para transformar um protótipo educacional em um utilitário de rede ativo e funcional:
 
