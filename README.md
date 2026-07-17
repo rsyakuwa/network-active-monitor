@@ -11,7 +11,7 @@ O projeto passou por um ciclo de melhorias contínuas para transformar um protó
 
 1. **Fase 1: A Concepção (Simulação Estática)**
    - **Como começou:** O sistema nasceu com uma interface gráfica simples (`Form` e `DataGridView`) contendo uma matriz fixa de dados congelada no próprio código (Hardcoded). O loop de interface precisou ser ajustado com `Application.Run` para garantir a persistência da tela. O comportamento simulava a varredura alterando cores textualmente.
-  ![Demonstração do Monitor de Ativos](assets/network-active-monitor.jpeg)
+  
    
 2. **Fase 2: Desacoplamento e Redes Reais (I/O e ICMP)**
    - **O Upgrade:** Substituição dos dados fixos por um mecanismo de leitura de arquivo externo (`servidores.txt`) em um caminho absoluto unificado (`C:\Temp`), facilitando a integração com relatórios gerados por CMDBs.
